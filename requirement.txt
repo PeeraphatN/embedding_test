@@ -1,0 +1,7 @@
+ollama
+sentence-transformers
+pandas
+python-dotenv
+torch
+transformers
+matplotlib

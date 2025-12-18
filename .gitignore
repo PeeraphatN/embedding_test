@@ -1,0 +1,4 @@
+.env
+mockup_data_*.csv
+benchmark_results.csv
+benchmark_results.png
